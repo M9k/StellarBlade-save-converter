@@ -83,10 +83,11 @@ I have not personally tested this conversion.
 
 ## Credits
 
-This tool and method were developed with the help of ChatGPT and have been personally tested by the author for **PC → PS5** save conversion.
+I research the format difference between the two saves and find out the two version are very similar, with a different header but with the same data inside and without any checksum, make it easy to edit.
+I tried some online tool but without any success, they all failed to let me export/import the data inside correctly.
+So I developed this tool with the help of ChatGPT and I have been personally tested it with great success, it also unlock all the archivements I had in the Steam version when I load it the first time.
 
 Special thanks to my girlfriend for lending me her PC so I could play Stellar Blade, and for gifting me her PS5 and allowing me to jailbreak it for research and testing purposes.
-
 She is simply the best girlfriend in the world. ❤️
 
 ## Important
